@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this directory, cite it as below."
+title: "EU anti-money-laundering supervisors and national law"
+authors:
+  - name: "Keltes"
+    website: "https://keltes.com"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+url: "https://github.com/kristofgbs/eu-aml-supervisors"
+abstract: "One record per EU Member State: the AML/CFT supervisor, the national law and guidance with official links, and the day the EU Anti-Money Laundering Regulation applies."
