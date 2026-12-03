@@ -1,0 +1,41 @@
+{
+  "name": "eu-aml-supervisors",
+  "title": "EU anti-money-laundering supervisors and national law",
+  "description": "One record per EU Member State: the AML/CFT supervisor, the national texts with official links, and the date the EU AMLR applies.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "aml",
+      "path": "https://raw.githubusercontent.com/kristofgbs/eu-aml-supervisors/main/aml.json",
+      "profile": "dataresource",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "aml-csv",
+      "path": "https://kristofgbs.github.io/eu-aml-supervisors/aml.csv",
+      "profile": "tabular-dataresource",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Keltes",
+      "path": "https://keltes.com/"
+    }
+  ],
+  "keywords": [
+    "anti-money laundering",
+    "AMLR",
+    "EU",
+    "compliance",
+    "supervisors"
+  ]
+}
