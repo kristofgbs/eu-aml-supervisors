@@ -439,4 +439,5 @@ the repository for reference managers.
 firms in the European Union: the obligations of the AMLR as fixed rules,
 each quoted from the text, and a firm's AML policy checked against them.
 This directory is the public part of that reading. It is not the product,
-and it carries none of it.
+and it carries none of it. `aml.json` and the country sections are generated
+from the packs Keltes holds, so a change in a pack is one commit here.
