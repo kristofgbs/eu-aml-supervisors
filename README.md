@@ -9,7 +9,11 @@ Anti-Money Laundering Regulation (Regulation (EU) 2024/1624) applies:
 Browse it as a site: **https://kristofgbs.github.io/eu-aml-supervisors/** — one page per Member
 State, with a sitemap, a `robots.txt` and an `llms.txt`.
 
-The same data as a machine-readable file: [`aml.json`](aml.json).
+The same data as a machine-readable file: [`aml.json`](aml.json). On the site it is also a
+[CSV](https://kristofgbs.github.io/eu-aml-supervisors/aml.csv), a
+[Frictionless data package](https://kristofgbs.github.io/eu-aml-supervisors/datapackage.json),
+[one full-text file](https://kristofgbs.github.io/eu-aml-supervisors/llms-full.txt) and a
+[feed](https://kristofgbs.github.io/eu-aml-supervisors/feed.xml).
 
 ## What this is, and what it is not
 
