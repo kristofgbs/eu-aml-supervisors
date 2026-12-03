@@ -6,6 +6,9 @@ guidance Keltes holds, each with an official link, and the day the EU
 Anti-Money Laundering Regulation (Regulation (EU) 2024/1624) applies:
 **10 July 2027**.
 
+Browse it as a site: **https://kristofgbs.github.io/eu-aml-supervisors/** — one page per Member
+State, with a sitemap, a `robots.txt` and an `llms.txt`.
+
 The same data as a machine-readable file: [`aml.json`](aml.json).
 
 ## What this is, and what it is not

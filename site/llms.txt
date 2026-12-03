@@ -1,0 +1,41 @@
+# EU AML directory
+
+> The AML/CFT supervisor and the national law of each of the 27 EU Member States, with official
+> links, compiled by Keltes. The EU Anti-Money Laundering Regulation applies from 10 July 2027.
+
+## Countries
+- [Luxembourg](https://kristofgbs.github.io/eu-aml-supervisors/countries/luxembourg.html): Commission de Surveillance du Secteur Financier.
+- [Belgium](https://kristofgbs.github.io/eu-aml-supervisors/countries/belgium.html): Nationale Bank van België / Banque nationale de Belgique.
+- [Finland](https://kristofgbs.github.io/eu-aml-supervisors/countries/finland.html): Finanssivalvonta.
+- [France](https://kristofgbs.github.io/eu-aml-supervisors/countries/france.html): Autorité de contrôle prudentiel et de résolution.
+- [Hungary](https://kristofgbs.github.io/eu-aml-supervisors/countries/hungary.html): Magyar Nemzeti Bank.
+- [Ireland](https://kristofgbs.github.io/eu-aml-supervisors/countries/ireland.html): Central Bank of Ireland.
+- [Latvia](https://kristofgbs.github.io/eu-aml-supervisors/countries/latvia.html): Latvijas Banka.
+- [Portugal](https://kristofgbs.github.io/eu-aml-supervisors/countries/portugal.html): Banco de Portugal.
+- [Sweden](https://kristofgbs.github.io/eu-aml-supervisors/countries/sweden.html): Finansinspektionen.
+- [Slovenia](https://kristofgbs.github.io/eu-aml-supervisors/countries/slovenia.html): Urad Republike Slovenije za preprečevanje pranja denarja.
+- [Slovakia](https://kristofgbs.github.io/eu-aml-supervisors/countries/slovakia.html): Finančná spravodajská jednotka.
+- [Netherlands](https://kristofgbs.github.io/eu-aml-supervisors/countries/netherlands.html): De Nederlandsche Bank N.V..
+- [Estonia](https://kristofgbs.github.io/eu-aml-supervisors/countries/estonia.html): Rahapesu Andmebüroo.
+- [Spain](https://kristofgbs.github.io/eu-aml-supervisors/countries/spain.html): Servicio Ejecutivo de la Comisión de Prevención del Blanqueo de….
+- [Poland](https://kristofgbs.github.io/eu-aml-supervisors/countries/poland.html): Generalny Inspektor Informacji Finansowej.
+- [Italy](https://kristofgbs.github.io/eu-aml-supervisors/countries/italy.html): Banca d'Italia.
+- [Austria](https://kristofgbs.github.io/eu-aml-supervisors/countries/austria.html): Finanzmarktaufsichtsbehörde.
+- [Czechia](https://kristofgbs.github.io/eu-aml-supervisors/countries/czechia.html): Finanční analytický úřad.
+- [Bulgaria](https://kristofgbs.github.io/eu-aml-supervisors/countries/bulgaria.html): Дирекция „Финансово разузнаване“ на Държавна агенция „Национална….
+- [Germany](https://kristofgbs.github.io/eu-aml-supervisors/countries/germany.html): Bundesanstalt für Finanzdienstleistungsaufsicht.
+- [Denmark](https://kristofgbs.github.io/eu-aml-supervisors/countries/denmark.html): Finanstilsynet.
+- [Croatia](https://kristofgbs.github.io/eu-aml-supervisors/countries/croatia.html): Hrvatska narodna banka.
+- [Lithuania](https://kristofgbs.github.io/eu-aml-supervisors/countries/lithuania.html): Lietuvos bankas.
+- [Romania](https://kristofgbs.github.io/eu-aml-supervisors/countries/romania.html): Banca Naţională a României.
+- [Greece](https://kristofgbs.github.io/eu-aml-supervisors/countries/greece.html): Τράπεζα της Ελλάδος.
+- [Malta](https://kristofgbs.github.io/eu-aml-supervisors/countries/malta.html): Financial Intelligence Analysis Unit.
+- [Cyprus](https://kristofgbs.github.io/eu-aml-supervisors/countries/cyprus.html): The Supervisory Authorities of section 59(1) of Law 188(I)/2007,….
+
+## Pages
+- [About](https://kristofgbs.github.io/eu-aml-supervisors/about.html)
+- [The data as JSON](https://raw.githubusercontent.com/kristofgbs/eu-aml-supervisors/main/aml.json)
+
+## Who keeps it
+Keltes (https://keltes.com) checks AML policies against the AMLR; this directory is the public
+part of the same reading. Not legal advice. Data under CC BY 4.0.
