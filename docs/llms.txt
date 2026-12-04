@@ -32,6 +32,10 @@
 - [Malta](https://kristofgbs.github.io/eu-aml-supervisors/countries/malta.html): Financial Intelligence Analysis Unit.
 - [Cyprus](https://kristofgbs.github.io/eu-aml-supervisors/countries/cyprus.html): The Supervisory Authorities of section 59(1) of Law 188(I)/2007,….
 
+## The regulation
+- [The AMLR in one page](https://kristofgbs.github.io/eu-aml-supervisors/amlr.html): what it is, when it applies, who it obliges.
+- [All 57 definitions of Article 2](https://kristofgbs.github.io/eu-aml-supervisors/definitions.html): verbatim, each with its number.
+
 ## Pages
 - [About](https://kristofgbs.github.io/eu-aml-supervisors/about.html)
 - [The data as JSON](https://raw.githubusercontent.com/kristofgbs/eu-aml-supervisors/main/aml.json)

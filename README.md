@@ -13,7 +13,8 @@ The same data as a machine-readable file: [`aml.json`](aml.json). On the site it
 [CSV](https://kristofgbs.github.io/eu-aml-supervisors/aml.csv), a
 [Frictionless data package](https://kristofgbs.github.io/eu-aml-supervisors/datapackage.json),
 [one full-text file](https://kristofgbs.github.io/eu-aml-supervisors/llms-full.txt) and a
-[feed](https://kristofgbs.github.io/eu-aml-supervisors/feed.xml).
+[feed](https://kristofgbs.github.io/eu-aml-supervisors/feed.xml); the 57 definitions of Article 2 of the
+regulation are [quoted verbatim](https://kristofgbs.github.io/eu-aml-supervisors/definitions.html).
 
 ## What this is, and what it is not
 
