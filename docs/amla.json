@@ -1,0 +1,142 @@
+{
+ "source": "https://www.amla.europa.eu/policy/regulatory-instruments_en",
+ "retrieved_on": "2026-11-21",
+ "instruments": [
+  {
+   "type": "RTS",
+   "basis": "AMLAR 11(6)",
+   "title": "Regulatory Technical Standards on a central AML/CFT database",
+   "status": "Consultation closed",
+   "url": null,
+   "recorded": null
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLD 31(3)",
+   "title": "Draft Regulatory Technical Standards on cross-border information exchange between Financial Intelligence Units",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/30577561-f478-42ad-9509-25639291d0a0_en?filename=Final%20Report%20-%20draft%20RTS%20under%2031%283%29%20AMLD.pdf",
+   "recorded": "2026-12-01"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLD 40(2)",
+   "title": "Draft Regulatory Technical Standards on the assessment of the inherent and residual risk profile of obliged entities (non-financial sector)",
+   "status": "Consultation closed",
+   "url": null,
+   "recorded": null
+  },
+  {
+   "type": "ITS",
+   "basis": "AMLR 69(3)",
+   "title": "Draft Implementing Technical Standards on the format for reporting suspicions and providing transaction records",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/2fdcdea1-1a17-4668-849c-d5bc762fb391_en?filename=Final%20Report%20-%20draft%20ITS%2069%283%29%20AMLR.pdf",
+   "recorded": "2026-12-01"
+  },
+  {
+   "type": "Guidelines",
+   "basis": "AMLR 26(5)",
+   "title": "Draft Guidelines on ongoing monitoring of business relationships",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en?filename=Final%20Report%20-%20Guidelines%20under%2026%285%29%20AMLR.pdf",
+   "recorded": "2026-12-03"
+  },
+  {
+   "type": "Guidelines",
+   "basis": "AMLR 10(4)",
+   "title": "Draft Guidelines on business-wide risk assessment",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en?filename=Final%20Report%20-%20Guidelines%20under%2010%284%29%20AMLR.pdf",
+   "recorded": "2026-12-03"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLD 46(4)",
+   "title": "Draft Regulatory Technical Standards on Home-Host Supervisory Cooperation",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/86561c3a-0910-445d-beb7-8f0a43360de0_en?filename=Final%20Report%20-%20RTS%20under%20Article%2046%284%29%20AMLD.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLR 16(4) and 17(3)",
+   "title": "Draft Regulatory Technical Standards on group-wide minimum requirements and additional measures",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/ffcb26fd-0a0e-4f4f-9c3d-9f3ce0a283b5_en?filename=Final%20Report%20-%20draft%20RTS%2016%284%29%20and%2017%283%29%20AMLR.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLR 28(1)",
+   "title": "Draft Regulatory Technical Standards on Customer Due Diligence",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/e15ab2e5-4074-4de8-bb9d-613dd8b7fdd1_en?filename=Final%20Report%20-%20draft%20RTS%2028%281%29%20AMLR.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLR 19(9)",
+   "title": "Draft Regulatory Technical Standards on criteria for identifying business relationships, occasional and linked transactions",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/32e5aea0-52dc-4b0c-b93a-b0dd373fcd0f_en?filename=Final%20Report%20-%20draft%20RTS%20under%20Article%2019%289%29%20AMLR.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "ITS",
+   "basis": "AMLAR 15(3)",
+   "title": "Draft Implementing Technical Standards on cooperation within the AML/CFT supervisory system",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/523b7780-4035-40c4-9d64-f1947ca0259a_en?filename=Final%20report%20-%20ITS%20under%20Article%2015%283%29%20AMLAR.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLD 53(10)",
+   "title": "Draft Regulatory Technical Standards on pecuniary sanctions, administrative measures and periodic penalty payments",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/9bf678c2-a39b-4d6a-a12c-8cc6d5aca59c_en?filename=Final%20Report%20-%20RTS%20under%20Article%2053%2810%29%20AMLD.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "ITS",
+   "basis": "AMLR 81(1)",
+   "title": "Draft Implementing Technical Standards on FIU reporting to the EPPO",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/180688e2-9cbc-4b40-84ea-1f9121f4d32f_en?filename=Final%20Report%20-%20ITS%20under%20Article%2081%281%29%20AMLR.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "ITS",
+   "basis": "AMLAR 41(2)",
+   "title": "Draft Implementing Technical Standards on AMLA reporting to the EPPO",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/993e4d38-eeef-4d9d-a3ec-85ff59f82d61_en?filename=Final%20Report%20-%20ITS%20under%20Article%2041%282%29%20AMLAR.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "ITS",
+   "basis": "AMLD 31(2)",
+   "title": "Draft Implementing Technical Standards on FIU-to-FIU exchanges",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/db186a43-0976-4aab-aee5-f5a2dcf560e5_en?filename=Final%20Report%20-%20ITS%20under%20Art%2031%282%29%20AMLD.pdf",
+   "recorded": "2026-11-25"
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLD 40(2)",
+   "title": "Draft Regulatory Technical Standards on the assessment of the inherent and residual risk profile of obliged entities (financial sector)",
+   "status": "Final report published",
+   "url": null,
+   "recorded": null
+  },
+  {
+   "type": "RTS",
+   "basis": "AMLAR 12(7)",
+   "title": "Draft Regulatory Technical Standards on the risk assessment for the purpose of selecting credit institutions",
+   "status": "Final report published",
+   "url": "https://www.amla.europa.eu/document/download/1c8bca18-fb5e-4b5e-afee-848111754238_en?filename=2.1_20251216_Final%20report%20-%20RTS%20under%20art.%2012%287%29%20AMLAR.pdf",
+   "recorded": "2026-11-25"
+  }
+ ]
+}
