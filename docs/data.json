@@ -1,0 +1,64 @@
+{
+ "@context": "https://schema.org",
+ "@type": "DataCatalog",
+ "name": "EU AML reference data",
+ "url": "https://kristofgbs.github.io/eu-aml-supervisors/data.json",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Keltes",
+  "url": "https://keltes.com/"
+ },
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "dataset": [
+  {
+   "@type": "Dataset",
+   "name": "AML supervisors and national law of the 27 Member States",
+   "url": "https://kristofgbs.github.io/eu-aml-supervisors/",
+   "distribution": {
+    "@type": "DataDownload",
+    "contentUrl": "https://raw.githubusercontent.com/kristofgbs/eu-aml-supervisors/main/aml.json",
+    "encodingFormat": "application/json"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "Definitions of Article 2 of the AMLR, verbatim",
+   "url": "https://kristofgbs.github.io/eu-aml-supervisors/definitions.html",
+   "distribution": {
+    "@type": "DataDownload",
+    "contentUrl": "https://kristofgbs.github.io/eu-aml-supervisors/definitions.json",
+    "encodingFormat": "application/json"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "The AMLR's 90 articles with their titles",
+   "url": "https://kristofgbs.github.io/eu-aml-supervisors/articles.html",
+   "distribution": {
+    "@type": "DataDownload",
+    "contentUrl": "https://kristofgbs.github.io/eu-aml-supervisors/articles.json",
+    "encodingFormat": "application/json"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "The AMLD6's 80 articles with their titles",
+   "url": "https://kristofgbs.github.io/eu-aml-supervisors/amld6.html",
+   "distribution": {
+    "@type": "DataDownload",
+    "contentUrl": "https://kristofgbs.github.io/eu-aml-supervisors/amld6.json",
+    "encodingFormat": "application/json"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "AMLR AI benchmark, 21 November 2026",
+   "url": "https://kristofgbs.github.io/amlr-ai-benchmark/",
+   "distribution": {
+    "@type": "DataDownload",
+    "contentUrl": "https://raw.githubusercontent.com/kristofgbs/amlr-ai-benchmark/main/data/benchmark.json",
+    "encodingFormat": "application/json"
+   }
+  }
+ ]
+}

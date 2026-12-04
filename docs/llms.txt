@@ -37,6 +37,7 @@
 - [All 57 definitions of Article 2](https://kristofgbs.github.io/eu-aml-supervisors/definitions.html): verbatim, each with its number.
 - [The 90 articles, with their titles](https://kristofgbs.github.io/eu-aml-supervisors/articles.html): each to the reading or to EUR-Lex.
 - [AMLD6's 80 articles](https://kristofgbs.github.io/eu-aml-supervisors/amld6.html): the directive's table of contents.
+- [All the data in one catalog](https://kristofgbs.github.io/eu-aml-supervisors/data.json), and [the firm](https://kristofgbs.github.io/eu-aml-supervisors/keltes.html).
 
 ## Pages
 - [About](https://kristofgbs.github.io/eu-aml-supervisors/about.html)
