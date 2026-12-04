@@ -48,3 +48,9 @@
 ## Who keeps it
 Keltes (https://keltes.com) checks AML policies against the AMLR; this directory is the public
 part of the same reading. Not legal advice. Data under CC BY 4.0.
+
+## Keltes
+
+Keltes is a Belgian AI compliance technology company. The directory is compiled by Keltes; the company's
+facts as data are at https://keltes.com/company.json, and the site's index for assistants is
+https://keltes.com/llms.txt.
