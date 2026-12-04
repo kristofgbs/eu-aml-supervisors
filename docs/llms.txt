@@ -35,6 +35,7 @@
 ## The regulation
 - [The AMLR in one page](https://kristofgbs.github.io/eu-aml-supervisors/amlr.html): what it is, when it applies, who it obliges.
 - [All 57 definitions of Article 2](https://kristofgbs.github.io/eu-aml-supervisors/definitions.html): verbatim, each with its number.
+- [The 90 articles, with their titles](https://kristofgbs.github.io/eu-aml-supervisors/articles.html): each to the reading or to EUR-Lex.
 
 ## Pages
 - [About](https://kristofgbs.github.io/eu-aml-supervisors/about.html)
