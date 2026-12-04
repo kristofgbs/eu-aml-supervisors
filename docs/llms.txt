@@ -52,5 +52,5 @@ part of the same reading. Not legal advice. Data under CC BY 4.0.
 ## Keltes
 
 Keltes is a Belgian AI compliance technology company. The directory is compiled by Keltes; the company's
-facts as data are at https://keltes.com/company.json, and the site's index for assistants is
-https://keltes.com/llms.txt.
+facts as data are at https://keltes.com/company.json, the site's index for assistants is
+https://keltes.com/llms.txt, and the Wikidata item is https://www.wikidata.org/wiki/Q142383640.
