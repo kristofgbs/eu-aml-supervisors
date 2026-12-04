@@ -1,0 +1,46 @@
+[
+ {
+  "annex": "IV",
+  "title": "List of high value goods referred to in Article 2(1), point (54)",
+  "groups": [
+   {
+    "heading": null,
+    "items": [
+     "Jewellery, gold- or silversmith articles of a value exceeding EUR 10 000 or the equivalent in national currency;",
+     "Clocks and watches of a value exceeding EUR 10 000 or the equivalent in national currency;",
+     "Motor vehicles of a price exceeding EUR 250 000 or the equivalent in national currency;",
+     "Aircraft of a price exceeding EUR 7 500 000 or the equivalent in national currency;",
+     "Watercraft of a price exceeding EUR 7 500 000 or the equivalent in national currency."
+    ]
+   }
+  ]
+ },
+ {
+  "annex": "V",
+  "title": "Precious metals and stones referred to in Article 2(1), point (55)",
+  "groups": [
+   {
+    "heading": "Precious metals",
+    "items": [
+     "Gold",
+     "Silver",
+     "Platinium",
+     "Iridium",
+     "Osmium",
+     "Palladium",
+     "Rhodium",
+     "Rhutenium."
+    ]
+   },
+   {
+    "heading": "Precious stones",
+    "items": [
+     "Diamond",
+     "Ruby",
+     "Sapphire",
+     "Emerald."
+    ]
+   }
+  ]
+ }
+]
